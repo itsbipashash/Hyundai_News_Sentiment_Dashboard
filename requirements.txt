@@ -1,0 +1,14 @@
+requests==2.31.0
+beautifulsoup4==4.12.3
+lxml==5.2.1
+pandas==2.2.2
+transformers==4.40.0
+torch==2.3.0
+sentencepiece==0.2.0
+streamlit==1.35.0
+plotly==5.22.0
+matplotlib==3.9.0
+fastapi==0.111.0
+uvicorn==0.30.0
+deep-translator==1.11.4
+gTTS==2.5.1
